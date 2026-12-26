@@ -204,7 +204,8 @@ def translate_titles(items, api_key: str):
     time.sleep(60)
     req = urllib.request.Request(
         GROQ_URL, data=json.dumps(payload).encode(),
-        headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
+        headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json",
+                 "User-Agent": "Mozilla/5.0 (compatible; ai-news-radar/1.0)"},
     )
     with urllib.request.urlopen(req, timeout=60) as resp:
         data = json.loads(resp.read())
