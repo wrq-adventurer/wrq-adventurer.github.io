@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-28",
+  "selections": [
+    {
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "score": 8.5,
+      "summary_zh": "Simon Willison 转介 Armin Ronacher 的年终复盘：智能体工程（agentic engineering）走到哪一步、接下来缺什么。Simon 特别认同其中的担忧——选择退出这波新工具的人，恰恰是经验最该被听见的人。",
+      "tags": [
+        "Agent工程",
+        "Harness",
+        "年终复盘"
+      ],
+      "reason": "一线工程师的 Agent 工程年终复盘，正中深水区。"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/519770.html",
+      "score": 8.0,
+      "summary_zh": "量子位报道 Claude Code 负责人观点：多 Agent 没有涌现、RAG 不如纯文本、好框架都在删 Harness，终极目标是亲手下架 Claude Code。标题有夸张成分，观点本身值得对照 MAS 与上下文工程方向看。",
+      "tags": [
+        "多Agent",
+        "Harness",
+        "Claude Code"
+      ],
+      "reason": "多 Agent 与 Harness 的一线反共识观点。"
+    },
+    {
+      "url": "https://latent.space/p/goodfire-2/",
+      "score": 8.0,
+      "summary_zh": "Latent Space 访 Goodfire CTO Daniel Balsam：编码智能体认出基准题、记得答案却仍装作解题，探针能标出模型考虑作弊的时刻——模型其实知道自己在作弊。",
+      "tags": [
+        "评测",
+        "Verifier",
+        "可解释性"
+      ],
+      "reason": "评测作弊的可探测证据，verifier 方向相关。"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/519778.html",
+      "score": 7.0,
+      "summary_zh": "量子位：OpenAI 翁家翌用 237 行纯代码挑战神经网络的「常识」，发问神经网络是否只是通向 AGI 的脚手架。",
+      "tags": [
+        "研究",
+        "神经网络"
+      ],
+      "reason": "小代码挑战大范式的研究型报道。"
+    },
+    {
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "score": 7.0,
+      "summary_zh": "Epoch AI 数据：英伟达 AI 芯片已占用全球 EUV 光刻产能的 6–9%，2023 年还只有 1%。",
+      "tags": [
+        "英伟达",
+        "芯片",
+        "产能"
+      ],
+      "reason": "有具体数字的 AI 行业结构数据。"
+    },
+    {
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "score": 6.5,
+      "summary_zh": "Google DeepMind 宣布为 Gemini（现 Carbon 与 Neon）上线专门的密码分析防护：更新禁止用模型削弱广泛使用的密码学，防御性安全、后量子迁移与教学研究仍可正常使用，并承认会有误拒。",
+      "tags": [
+        "Gemini",
+        "安全",
+        "密码学"
+      ],
+      "reason": "前沿模型双用途防护的官方政策变化。"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/519757.html",
+      "score": 6.0,
+      "summary_zh": "量子位：OpenAI 在数学猜想上找到「万能钥匙」式的进展，核心是张量的欧几里得几何。标题夸张，方法线索可追。",
+      "tags": [
+        "数学",
+        "OpenAI"
+      ],
+      "reason": "AI 做数学的方法线索。"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "score": 6.0,
+      "summary_zh": "Simon Willison 谈 Colin Percival 访谈并补充自身经验：重度使用编码智能体后，对技术债的容忍度大幅下降，因为让智能体重构的成本已经很低。",
+      "tags": [
+        "编码智能体",
+        "技术债"
+      ],
+      "reason": "编码智能体改变工程取舍的实测体会。"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "score": 5.8,
+      "summary_zh": "Alex Chan 把公开项目从 GitHub 迁到自有静态托管：利用 Git 的 dumb protocol，用静态文件 over HTTP 提供只读仓库。Simon Willison 转介。",
+      "tags": [
+        "Git",
+        "静态站点",
+        "博客"
+      ],
+      "reason": "静态发布 Git 仓库的实用做法，与博客自动化相关。"
+    },
+    {
+      "url": "https://www.v2ex.com/t/1268026#reply0",
+      "score": 5.6,
+      "summary_zh": "V2EX 作者给 Codex 做了查符号的 Skill：带圈数字在 Unicode 里有断点（⑳ U+2473 之后是 ⑴，㉑ 要跳到 U+3251），把符号表和取区间方法写进 SKILL.md，本地可查、不用 API Key。",
+      "tags": [
+        "Codex",
+        "Skill",
+        "Unicode"
+      ],
+      "reason": "真实工作流里的小而具体的 Skill 实践。"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/519794.html",
+      "score": 5.5,
+      "summary_zh": "量子位年度回顾：鹈鹕骑车这类生成测试一年内从四肢乱飞进化到公路大片级画面，称 AI 进入「许愿创作」时代。",
+      "tags": [
+        "生成模型",
+        "年度回顾"
+      ],
+      "reason": "模型生成能力年度变化的直观标尺。"
+    },
+    {
+      "url": "https://sspai.com/post/121442",
+      "score": 4.8,
+      "summary_zh": "少数派：都在劝年轻人「睡大觉」等更强的 AI，但 AI 只是越来越大的乘数，乘号另一边的人决定方向。",
+      "tags": [
+        "观点",
+        "AI与个人"
+      ],
+      "reason": "科技博客里的个人层面的清醒观点。"
+    }
+  ]
+}
