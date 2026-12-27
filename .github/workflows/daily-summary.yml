@@ -86,6 +86,10 @@ jobs:
       - name: Add blogger section
         # 博主动态 from ai-tweets.json collected that morning.
         run: python3 radar/bloggers.py
+      - name: Add Muse section
+        # Muse 动态 from muse-items.json collected that morning
+        # (public search, original posts verified). No items, no section.
+        run: python3 radar/muse_section.py
       - name: Box each item in a card
         # Wraps every item in <section class="digest-item"> so the digest
         # CSS can box each news item. Idempotent, never fails the run.

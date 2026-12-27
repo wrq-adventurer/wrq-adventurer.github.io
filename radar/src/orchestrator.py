@@ -1,6 +1,7 @@
 """Main orchestrator coordinating the entire workflow."""
 
 import asyncio
+import json
 from collections import defaultdict
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
@@ -8,11 +9,18 @@ from functools import cached_property
 from pathlib import Path
 from typing import Dict, List, Literal, Optional
 from urllib.parse import unquote_plus, urlsplit
+from zoneinfo import ZoneInfo
 import httpx
 from rich.console import Console
 
 from .console_icons import get_icons
-from .models import Config, ContentItem
+from .models import (
+    ClassificationResult,
+    Config,
+    ContentAnalysis,
+    ContentItem,
+    ProcessingResult,
+)
 from .storage.manager import StorageManager, safe_output_path
 from .services.email import EmailManager
 from .services.webhook import WebhookNotifier
@@ -270,6 +278,9 @@ class HorizonOrchestrator:
             else None
         )
         self.last_fetch_report: Optional[FetchReport] = None
+        # True when today's Muse preselection replaced Groq scoring;
+        # enrichment and topic dedup (both Groq) are then skipped.
+        self._muse_selection_active = False
 
     @cached_property
     def ai_client(self) -> AIClient:
@@ -857,7 +868,7 @@ class HorizonOrchestrator:
             )
 
         deduped_items = threshold_items
-        if topic_dedup and deduped_items:
+        if topic_dedup and deduped_items and not self._muse_selection_active:
             profile_groups: Dict[str, List[ContentItem]] = defaultdict(list)
             for item in deduped_items:
                 profile_id = (
@@ -1163,6 +1174,13 @@ class HorizonOrchestrator:
         """
         if not items:
             return EnrichmentBatchResult()
+        if self._muse_selection_active:
+            # Muse preselection carries Chinese summaries; the summarizer
+            # falls back to analysis summaries, so skip the Groq pass.
+            self.console.print(
+                "Muse selection active: skipping Groq enrichment"
+            )
+            return EnrichmentBatchResult()
 
         self.console.print(
             f"{self.icons['enrich']} Enriching with background knowledge..."
@@ -1188,6 +1206,101 @@ class HorizonOrchestrator:
         self.console.print("")
         return result
 
+    def _load_muse_selection(self) -> Optional[Dict[str, dict]]:
+        """Load today's Muse preselection, or None to use Groq scoring.
+
+        radar/data/muse-selection.json is written by the 06:50 collection
+        job: {"date": "YYYY-MM-DD", "selections": [{url, score,
+        summary_zh, tags, reason}]}. Missing, stale (not today in
+        Asia/Shanghai), or malformed -> None (full Groq fallback).
+        """
+        candidates = [
+            Path(__file__).resolve().parent.parent / "data" / "muse-selection.json",
+            Path("data/muse-selection.json"),
+        ]
+        path = next((p for p in candidates if p.is_file()), None)
+        if path is None:
+            return None
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+            today = datetime.now(ZoneInfo("Asia/Shanghai")).strftime("%Y-%m-%d")
+            if not isinstance(data, dict) or data.get("date") != today:
+                return None
+            selections = data.get("selections")
+            if not isinstance(selections, list) or not selections:
+                return None
+            by_url: Dict[str, dict] = {}
+            for sel in selections:
+                if not isinstance(sel, dict):
+                    return None
+                url = sel.get("url")
+                score = sel.get("score")
+                summary = sel.get("summary_zh")
+                if not isinstance(url, str) or not url:
+                    return None
+                if not isinstance(score, (int, float)) or isinstance(score, bool):
+                    return None
+                if not isinstance(summary, str) or not summary.strip():
+                    return None
+                tags = sel.get("tags") or []
+                if not isinstance(tags, list):
+                    return None
+                by_url[url.rstrip("/")] = {
+                    "score": max(0.0, min(10.0, float(score))),
+                    "summary_zh": summary.strip(),
+                    "tags": [str(t) for t in tags],
+                    "reason": str(sel.get("reason") or "Muse preselection"),
+                }
+            return by_url
+        except Exception as exc:
+            self.console.print(
+                f"[yellow]Muse selection unreadable ({exc}); "
+                "falling back to Groq scoring[/yellow]"
+            )
+            return None
+
+    def _apply_muse_selection(
+        self, items: List[ContentItem], selection: Dict[str, dict]
+    ) -> int:
+        """Synthesize analysis from Muse's selection; no AI call.
+
+        Selected items get Muse's score/Chinese summary/tags; everything
+        else gets score 0 (below every profile threshold). Profile comes
+        from source configuration, never the AI classifier. Returns how
+        many fetched items matched the selection.
+        """
+        matched = 0
+        for item in items:
+            requested = item.profile
+            if isinstance(requested, str) and requested in self.profiles.ids:
+                profile_id = requested
+            elif isinstance(requested, list) and requested:
+                profile_id = requested[0]
+            else:
+                profile_id = self.profiles.default_profile
+            sel = selection.get(str(item.url).rstrip("/"))
+            if sel is not None:
+                matched += 1
+                analysis = ContentAnalysis(
+                    score=sel["score"],
+                    reason=sel["reason"],
+                    summary=sel["summary_zh"],
+                    tags=sel["tags"],
+                )
+            else:
+                analysis = ContentAnalysis(
+                    score=0.0,
+                    reason="Not in Muse preselection",
+                    summary=item.title,
+                )
+            item.processing = ProcessingResult(
+                classification=ClassificationResult(
+                    profile=profile_id, method="source_override"
+                ),
+                analysis=analysis,
+            )
+        return matched
+
     async def analyze_items(self, items: List[ContentItem]) -> List[ContentItem]:
         """Analyze content items with AI.
 
@@ -1197,6 +1310,21 @@ class HorizonOrchestrator:
         Returns:
             List[ContentItem]: Analyzed items
         """
+        selection = self._load_muse_selection()
+        if selection is not None:
+            matched = self._apply_muse_selection(items, selection)
+            if matched > 0:
+                self._muse_selection_active = True
+                self.console.print(
+                    f"Muse selection active: {matched}/{len(items)} items "
+                    "scored by Muse, Groq scoring skipped"
+                )
+                return items
+            self.console.print(
+                "[yellow]Muse selection matched 0 fetched items; "
+                "falling back to Groq scoring[/yellow]"
+            )
+
         self.console.print(f"{self.icons['ai']} Analyzing content with AI...")
 
         ai_client = self.ai_client
