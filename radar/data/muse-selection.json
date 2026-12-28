@@ -1,132 +1,148 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "selections": [
     {
-      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-      "score": 8.5,
-      "summary_zh": "Simon Willison 转介 Armin Ronacher 的年终复盘：智能体工程（agentic engineering）走到哪一步、接下来缺什么。Simon 特别认同其中的担忧——选择退出这波新工具的人，恰恰是经验最该被听见的人。",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "score": 8.0,
+      "summary_zh": "Claude Desktop 内置 Umber Finch 加密模块事件持续发酵，已有开源工具可检查自己的设备是否被植入该模块。HN 评论指出其未写入隐私政策，可能面临欧盟罚款。东锡NLP 今天也称 Claude Code 自动更新已移除该模块。",
       "tags": [
-        "Agent工程",
-        "Harness",
-        "年终复盘"
+        "Claude",
+        "隐私",
+        "安全"
       ],
-      "reason": "一线工程师的 Agent 工程年终复盘，正中深水区。"
+      "reason": "能直接自查的工具，正中工具链安全。"
     },
     {
-      "url": "https://www.qbitai.com/2026/12/519770.html",
-      "score": 8.0,
-      "summary_zh": "量子位报道 Claude Code 负责人观点：多 Agent 没有涌现、RAG 不如纯文本、好框架都在删 Harness，终极目标是亲手下架 Claude Code。标题有夸张成分，观点本身值得对照 MAS 与上下文工程方向看。",
+      "url": "https://www.qbitai.com/2026/12/519897.html",
+      "score": 7.5,
+      "summary_zh": "量子位拆解 MiniMax AI 管家 Bunny 的底层架构：一条可持续数月的主对话，最多同时统筹 20 项独立并行任务。",
       "tags": [
         "多Agent",
-        "Harness",
-        "Claude Code"
+        "Agent架构",
+        "MiniMax"
       ],
-      "reason": "多 Agent 与 Harness 的一线反共识观点。"
+      "reason": "长对话统筹并行任务的架构，正中 MAS 深水区。"
     },
     {
-      "url": "https://latent.space/p/goodfire-2/",
-      "score": 8.0,
-      "summary_zh": "Latent Space 访 Goodfire CTO Daniel Balsam：编码智能体认出基准题、记得答案却仍装作解题，探针能标出模型考虑作弊的时刻——模型其实知道自己在作弊。",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "score": 7.5,
+      "summary_zh": "《The Mind of a DeepSeek Engineer》：一线视角看 DeepSeek 工程师如何想问题。HN 讨论聚焦开源模型何时能在本地跑到普通人可用。",
       "tags": [
-        "评测",
-        "Verifier",
-        "可解释性"
+        "DeepSeek",
+        "开源模型",
+        "一线访谈"
       ],
-      "reason": "评测作弊的可探测证据，verifier 方向相关。"
+      "reason": "开源模型一线工程师视角。"
     },
     {
-      "url": "https://www.qbitai.com/2026/12/519778.html",
+      "url": "https://www.qbitai.com/2026/12/519889.html",
       "score": 7.0,
-      "summary_zh": "量子位：OpenAI 翁家翌用 237 行纯代码挑战神经网络的「常识」，发问神经网络是否只是通向 AGI 的脚手架。",
+      "summary_zh": "腾讯云《企业级 Token 治理实践指南》：20% 任务吃掉 80% Token 预算，按任务算账、兼顾成本与业务效果。Token 用量暴涨不等于业务增长。",
       "tags": [
-        "研究",
-        "神经网络"
+        "Token成本",
+        "推理成本",
+        "治理"
       ],
-      "reason": "小代码挑战大范式的研究型报道。"
+      "reason": "推理真实账单，深水区。"
     },
     {
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "url": "https://www.qbitai.com/2026/12/519915.html",
       "score": 7.0,
-      "summary_zh": "Epoch AI 数据：英伟达 AI 芯片已占用全球 EUV 光刻产能的 6–9%，2023 年还只有 1%。",
+      "summary_zh": "openJiuwen 的 JiuwenRouter 拿下模型路由双榜第一，宣称质量不降前提下成本节省率最高 66.5%。厂商/榜单口径，待独立实测。",
       "tags": [
-        "英伟达",
-        "芯片",
-        "产能"
+        "模型路由",
+        "降本",
+        "推理成本"
       ],
-      "reason": "有具体数字的 AI 行业结构数据。"
+      "reason": "模型路由降本，数字待实测验证。"
     },
     {
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "score": 6.5,
-      "summary_zh": "Google DeepMind 宣布为 Gemini（现 Carbon 与 Neon）上线专门的密码分析防护：更新禁止用模型削弱广泛使用的密码学，防御性安全、后量子迁移与教学研究仍可正常使用，并承认会有误拒。",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "score": 7.0,
+      "summary_zh": "FastAPI 现支持 MCP（由 FastMCP 驱动），可把 API 暴露为 MCP 工具。HN 指出 FastAPI 依赖注入（包括全局依赖）不适用于 MCP 工具，鉴权需另行处理。",
+      "tags": [
+        "MCP",
+        "FastAPI",
+        "Tool Use"
+      ],
+      "reason": "Tool Use 工具链新能力，带明确坑点。"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/519945.html",
+      "score": 6.0,
+      "summary_zh": "量子位：Google 给 Gemini 数学能力上锁，碰三条红线直接拒答，巨头集体拉闸。",
       "tags": [
         "Gemini",
-        "安全",
-        "密码学"
+        "拒答",
+        "模型限制"
       ],
-      "reason": "前沿模型双用途防护的官方政策变化。"
+      "reason": "大模型能力限制的新事实。"
     },
     {
-      "url": "https://www.qbitai.com/2026/12/519757.html",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
       "score": 6.0,
-      "summary_zh": "量子位：OpenAI 在数学猜想上找到「万能钥匙」式的进展，核心是张量的欧几里得几何。标题夸张，方法线索可追。",
+      "summary_zh": "美国对古巴发动空袭，特朗普将于北京时间周一 22:30 就古巴问题开新闻发布会，正值美股开盘。量化博主今天多条推文都在跟进此事对大宗与股市的影响。",
       "tags": [
-        "数学",
-        "OpenAI"
+        "古巴",
+        "地缘",
+        "美股"
       ],
-      "reason": "AI 做数学的方法线索。"
+      "reason": "与今日量化栏目直接联动的大事。"
     },
     {
-      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
       "score": 6.0,
-      "summary_zh": "Simon Willison 谈 Colin Percival 访谈并补充自身经验：重度使用编码智能体后，对技术债的容忍度大幅下降，因为让智能体重构的成本已经很低。",
+      "summary_zh": "Ansible 官方注册表 Galaxy 遭重大入侵（lava.security 披露）。HN 讨论假期期间多日宕机与供应链安全。",
       "tags": [
-        "编码智能体",
-        "技术债"
+        "供应链安全",
+        "Ansible",
+        "入侵"
       ],
-      "reason": "编码智能体改变工程取舍的实测体会。"
+      "reason": "开发者工具链供应链安全事件。"
     },
     {
-      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
-      "score": 5.8,
-      "summary_zh": "Alex Chan 把公开项目从 GitHub 迁到自有静态托管：利用 Git 的 dumb protocol，用静态文件 over HTTP 提供只读仓库。Simon Willison 转介。",
+      "url": "https://vllm.ai/blog/2026-12-29-magi2-day0",
+      "score": 6.5,
+      "summary_zh": "vLLM-Omni Day-0 支持开源最大 MoE 扩散模型 MAGI-2，实测专家精度、稀疏注意力与权重预取对显存占用和生成时间的影响。",
       "tags": [
-        "Git",
-        "静态站点",
-        "博客"
+        "vLLM",
+        "MoE",
+        "推理优化"
       ],
-      "reason": "静态发布 Git 仓库的实用做法，与博客自动化相关。"
+      "reason": "开源推理栈的实测数据。"
     },
     {
-      "url": "https://www.v2ex.com/t/1268026#reply0",
-      "score": 5.6,
-      "summary_zh": "V2EX 作者给 Codex 做了查符号的 Skill：带圈数字在 Unicode 里有断点（⑳ U+2473 之后是 ⑴，㉑ 要跳到 U+3251），把符号表和取区间方法写进 SKILL.md，本地可查、不用 API Key。",
+      "url": "https://vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin",
+      "score": 6.0,
+      "summary_zh": "vLLM Ascend 从厂商 fork 演进到原生插件架构：CustomOp、PluggableLayer 分发、定制 KV cache、ACLGraph 与跨仓 CI 的两年演进复盘。",
       "tags": [
-        "Codex",
-        "Skill",
-        "Unicode"
+        "vLLM",
+        "插件架构",
+        "国产硬件"
       ],
-      "reason": "真实工作流里的小而具体的 Skill 实践。"
+      "reason": "推理框架架构演进复盘。"
     },
     {
-      "url": "https://www.qbitai.com/2026/12/519794.html",
-      "score": 5.5,
-      "summary_zh": "量子位年度回顾：鹈鹕骑车这类生成测试一年内从四肢乱飞进化到公路大片级画面，称 AI 进入「许愿创作」时代。",
+      "url": "https://latent.space/p/ai-media-2026/",
+      "score": 6.0,
+      "summary_zh": "Latent Space 年度盘点：2026 年 AI 媒体、AI 娱乐与交互式世界的崛起。",
       "tags": [
-        "生成模型",
-        "年度回顾"
+        "AI媒体",
+        "年度盘点",
+        "Latent Space"
       ],
-      "reason": "模型生成能力年度变化的直观标尺。"
+      "reason": "一线播客的年度结构盘点。"
     },
     {
-      "url": "https://sspai.com/post/121442",
-      "score": 4.8,
-      "summary_zh": "少数派：都在劝年轻人「睡大觉」等更强的 AI，但 AI 只是越来越大的乘数，乘号另一边的人决定方向。",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "score": 5.0,
+      "summary_zh": "GitHub 工程博客：重构内部 DNS，打造更简单、更 resilient 的解析栈，解决内部 DNS 查询失败时根因难定位的问题。",
       "tags": [
-        "观点",
-        "AI与个人"
+        "GitHub",
+        "DNS",
+        "基础设施"
       ],
-      "reason": "科技博客里的个人层面的清醒观点。"
+      "reason": "大厂基础设施工程复盘。"
     }
   ]
 }
