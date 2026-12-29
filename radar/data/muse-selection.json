@@ -1,148 +1,138 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "selections": [
     {
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "score": 8.0,
-      "summary_zh": "Claude Desktop 内置 Umber Finch 加密模块事件持续发酵，已有开源工具可检查自己的设备是否被植入该模块。HN 评论指出其未写入隐私政策，可能面临欧盟罚款。东锡NLP 今天也称 Claude Code 自动更新已移除该模块。",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "score": 7.0,
+      "summary_zh": "Google 公布其测试环境发生未授权数据外泄事件，HN 讨论聚焦其安全记录与事件影响，细节以 Google 原文为准。",
+      "tags": [
+        "安全",
+        "Google"
+      ],
+      "reason": "AI 安全硬事件，需交代前情"
+    },
+    {
+      "url": "https://github.com/simeronAI/marlin",
+      "score": 6.5,
+      "summary_zh": "Marlin-4B 以 2.6GB 体积宣称在窄任务上胜过 Mistral 24B 与 Gemma 12B 并达 115 tokens/s；HN 评论提醒小模型窄域微调胜大模型并非新事，关键在适用场景。",
+      "tags": [
+        "开源模型",
+        "小模型"
+      ],
+      "reason": "开源模型真实体验与宣称核查"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/520025.html",
+      "score": 6.5,
+      "summary_zh": "Sand.ai 开源视频生成模型 MAGI-2，放出全套代码与权重，国产算力已快速适配。",
+      "tags": [
+        "视频生成",
+        "开源"
+      ],
+      "reason": "开源权重全放出是硬事实"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/520014.html",
+      "score": 6.5,
+      "summary_zh": "OpenAI 新功能支持直接用 iPhone 开发 App，降低对 Mac 的依赖，编程门槛进一步下探。",
+      "tags": [
+        "Vibe Coding",
+        "OpenAI"
+      ],
+      "reason": "AI 工具链真实工作流变化"
+    },
+    {
+      "url": "https://www.v2ex.com/t/1268590#reply7",
+      "score": 6.0,
+      "summary_zh": "V2EX 用户复盘 Claude 被封后在项目关键期的替代尝试：ChatGPT/Astra 6.3 体感明显更差，一轮任务拖成一两天且结果难用。",
       "tags": [
         "Claude",
-        "隐私",
-        "安全"
+        "工具链"
       ],
-      "reason": "能直接自查的工具，正中工具链安全。"
+      "reason": "一线真实工作流与模型体感对比"
     },
     {
-      "url": "https://www.qbitai.com/2026/12/519897.html",
-      "score": 7.5,
-      "summary_zh": "量子位拆解 MiniMax AI 管家 Bunny 的底层架构：一条可持续数月的主对话，最多同时统筹 20 项独立并行任务。",
+      "url": "https://www.v2ex.com/t/1268609#reply3",
+      "score": 6.5,
+      "summary_zh": "作者用 Rust 做了本地工具 SkillScene，把多个少用 Skill 按场景聚合成一个场景 Skill，避免长期占上下文与误触发。",
       "tags": [
-        "多Agent",
-        "Agent架构",
-        "MiniMax"
+        "Skill",
+        "上下文工程"
       ],
-      "reason": "长对话统筹并行任务的架构，正中 MAS 深水区。"
+      "reason": "直击上下文占用与误触发的工程问题"
     },
     {
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "score": 7.5,
-      "summary_zh": "《The Mind of a DeepSeek Engineer》：一线视角看 DeepSeek 工程师如何想问题。HN 讨论聚焦开源模型何时能在本地跑到普通人可用。",
+      "url": "https://www.v2ex.com/t/1268624#reply3",
+      "score": 5.8,
+      "summary_zh": "V2EX 长帖复盘折腾模型网关、Agent 框架与工具链的经历，反思 AI 让原型变快但维护与真实需求仍决定产品能否长期用下去。",
       "tags": [
-        "DeepSeek",
-        "开源模型",
-        "一线访谈"
+        "Agent",
+        "反思"
       ],
-      "reason": "开源模型一线工程师视角。"
+      "reason": "结构规律式反思，非跑分宣传"
     },
     {
-      "url": "https://www.qbitai.com/2026/12/519889.html",
-      "score": 7.0,
-      "summary_zh": "腾讯云《企业级 Token 治理实践指南》：20% 任务吃掉 80% Token 预算，按任务算账、兼顾成本与业务效果。Token 用量暴涨不等于业务增长。",
-      "tags": [
-        "Token成本",
-        "推理成本",
-        "治理"
-      ],
-      "reason": "推理真实账单，深水区。"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/519915.html",
-      "score": 7.0,
-      "summary_zh": "openJiuwen 的 JiuwenRouter 拿下模型路由双榜第一，宣称质量不降前提下成本节省率最高 66.5%。厂商/榜单口径，待独立实测。",
-      "tags": [
-        "模型路由",
-        "降本",
-        "推理成本"
-      ],
-      "reason": "模型路由降本，数字待实测验证。"
-    },
-    {
-      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
-      "score": 7.0,
-      "summary_zh": "FastAPI 现支持 MCP（由 FastMCP 驱动），可把 API 暴露为 MCP 工具。HN 指出 FastAPI 依赖注入（包括全局依赖）不适用于 MCP 工具，鉴权需另行处理。",
-      "tags": [
-        "MCP",
-        "FastAPI",
-        "Tool Use"
-      ],
-      "reason": "Tool Use 工具链新能力，带明确坑点。"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/519945.html",
+      "url": "https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu",
       "score": 6.0,
-      "summary_zh": "量子位：Google 给 Gemini 数学能力上锁，碰三条红线直接拒答，巨头集体拉闸。",
+      "summary_zh": "vLLM-Omni 新增 Cloud TPU 后端，在 TPU v7x 上服务 FLUX、Qwen-Image、Wan 与 LTX-2，含 Pallas attention 与序列/CFG 并行。",
       "tags": [
-        "Gemini",
-        "拒答",
-        "模型限制"
+        "vLLM",
+        "TPU",
+        "推理"
       ],
-      "reason": "大模型能力限制的新事实。"
-    },
-    {
-      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
-      "score": 6.0,
-      "summary_zh": "美国对古巴发动空袭，特朗普将于北京时间周一 22:30 就古巴问题开新闻发布会，正值美股开盘。量化博主今天多条推文都在跟进此事对大宗与股市的影响。",
-      "tags": [
-        "古巴",
-        "地缘",
-        "美股"
-      ],
-      "reason": "与今日量化栏目直接联动的大事。"
-    },
-    {
-      "url": "https://lava.security/blog/ansible-galaxy-compromise",
-      "score": 6.0,
-      "summary_zh": "Ansible 官方注册表 Galaxy 遭重大入侵（lava.security 披露）。HN 讨论假期期间多日宕机与供应链安全。",
-      "tags": [
-        "供应链安全",
-        "Ansible",
-        "入侵"
-      ],
-      "reason": "开发者工具链供应链安全事件。"
+      "reason": "推理基础设施实质更新"
     },
     {
       "url": "https://vllm.ai/blog/2026-12-29-magi2-day0",
-      "score": 6.5,
-      "summary_zh": "vLLM-Omni Day-0 支持开源最大 MoE 扩散模型 MAGI-2，实测专家精度、稀疏注意力与权重预取对显存占用和生成时间的影响。",
+      "score": 5.5,
+      "summary_zh": "vLLM-Omni Day-0 支持开源最大 MoE 扩散模型 MAGI-2，实测专家精度、稀疏注意力与权重预取对显存和生成时间的影响。",
       "tags": [
         "vLLM",
-        "MoE",
-        "推理优化"
+        "MAGI-2"
       ],
-      "reason": "开源推理栈的实测数据。"
+      "reason": "带实测数据的 Day-0 适配"
     },
     {
-      "url": "https://vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin",
+      "url": "https://vllm.ai/blog/2026-12-29-minicpm-o-5-5",
+      "score": 7.0,
+      "summary_zh": "MiniCPM-o 5.5 在 vLLM-Omni Realtime 会话中实现全双工工具调用：从部分参数、客户端执行到语音回复的完整链路。",
+      "tags": [
+        "工具调用",
+        "多模态",
+        "Agent"
+      ],
+      "reason": "Tool Use 落地链路完整展示"
+    },
+    {
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "score": 7.0,
+      "summary_zh": "GitHub 工程博客访谈 Niels Provos，谈 bcrypt、蜜罐与 AI Agent，并以 Anthropic Mythos 发现 OpenBSD 漏洞为例讨论事情如何出错。",
+      "tags": [
+        "安全",
+        "AI Agent",
+        "访谈"
+      ],
+      "reason": "一线人物长访谈加安全视角"
+    },
+    {
+      "url": "https://latent.space/p/dailygram/",
+      "score": 5.5,
+      "summary_zh": "Latent Space 访谈 Deepgram 联创 Kwindla Hultman Kramer，谈语音 Agent、为 AI 构建的语音基准与「计算的未来是对话」。",
+      "tags": [
+        "语音 Agent",
+        "访谈"
+      ],
+      "reason": "顶级一线访谈"
+    },
+    {
+      "url": "https://latent.space/p/ainews-declaude/",
       "score": 6.0,
-      "summary_zh": "vLLM Ascend 从厂商 fork 演进到原生插件架构：CustomOp、PluggableLayer 分发、定制 KV cache、ACLGraph 与跨仓 CI 的两年演进复盘。",
+      "summary_zh": "Latent Space AINews 汇总开发者对 Anthropic 的情绪跌至新低（#DeClaude），同时 $ANT 市值突破 2 万亿美元。",
       "tags": [
-        "vLLM",
-        "插件架构",
-        "国产硬件"
+        "Anthropic",
+        "行业动态"
       ],
-      "reason": "推理框架架构演进复盘。"
-    },
-    {
-      "url": "https://latent.space/p/ai-media-2026/",
-      "score": 6.0,
-      "summary_zh": "Latent Space 年度盘点：2026 年 AI 媒体、AI 娱乐与交互式世界的崛起。",
-      "tags": [
-        "AI媒体",
-        "年度盘点",
-        "Latent Space"
-      ],
-      "reason": "一线播客的年度结构盘点。"
-    },
-    {
-      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
-      "score": 5.0,
-      "summary_zh": "GitHub 工程博客：重构内部 DNS，打造更简单、更 resilient 的解析栈，解决内部 DNS 查询失败时根因难定位的问题。",
-      "tags": [
-        "GitHub",
-        "DNS",
-        "基础设施"
-      ],
-      "reason": "大厂基础设施工程复盘。"
+      "reason": "行业结构与开发者情绪信号"
     }
   ]
 }
