@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "author": "Adam Grimes",
+    "url": "https://x.com/adamhgrimes/status/2138391707985297545",
+    "when": "2026-12-31T05:48:07+08:00",
+    "text": "今年我打了 25,000 发子弹，做了超感官知觉实验（p 值约 0.001），还认真质疑了现实的本质。\n\n不知为何，这一切让我成了更好的交易者。\n\n我把这些写了下来。"
+  },
+  {
+    "author": "Price Action Lab",
+    "url": "https://x.com/PriceActionLab/status/2138388709825233150",
+    "when": "2026-12-31T05:36:12+08:00",
+    "text": "我通过量子加密信道、带普朗克尺度压缩和海森堡不确定性校正联系上了圣诞老人，他说他在 X 上拉黑了很多人，他们就是他今年没来搞圣诞行情、反而去买美元的原因。$SPX"
+  },
+  {
+    "author": "Zoe_yiqifacai",
+    "url": "https://x.com/yiqifacai/status/2138300096089407754",
+    "when": "2026-12-30T23:44:05+08:00",
+    "text": "AI在2026的发展是现象级的，我自己做了一个BeyondCapital的小网站，研发帮我搭好框架部署一次之后。后续的功能开发，全部我直接给claude说话就可以实现，和grok bot也打通了，追踪X博主的功能就是我让grok协作完成的。\n我的IT经验，开发经验是0 ,但是基本可以做到言出法随。比如我看到X上有人推广的项目，不错的配色，不错的功能，只要复制一下发给claude,说我也想要，仔细思考，实现后二次核对，完全没有问题时候再让我审核发布，一句话就可以解决。\n传统的程序员多年的学习和经验的壁垒，2026被AI撕的粉碎，更可怕的是2027的共识，AI的发展速度可能是2026的十倍。\n这可能是传统意义上程序员的最后一个冬天。"
+  },
+  {
+    "author": "Serenity",
+    "url": "https://x.com/aleabitoreddit/status/2138297557424230554",
+    "when": "2026-12-30T23:33:59+08:00",
+    "text": "Elon Musk 在一篇谈 $TSLA Powercore 的帖子里说：“固态变压器是未来。”\n\n众包征集总是更有意思……有人有 SST（固态变压器）相关标的的投资逻辑吗，比如 $WOLF、Infineon、Delta、Sumida、Tokuyama 等？"
+  },
+  {
+    "author": "Zoe_yiqifacai",
+    "url": "https://x.com/yiqifacai/status/2138295705550655794",
+    "when": "2026-12-30T23:26:38+08:00",
+    "text": "给我的网站加「听文章」功能，我最后选了 mili-tts，非常好 🎧\n\n真的很 mini：\n• 全部下载约 11 MB，提醒客户只需下载一次\n• 在读者自己的设备上浏览器生成TTS实时阅读，文章内容不外传\n• 在我的 Mac 上，10 秒的语音不到 0.2 秒就生成好\n• 三种声音，两女一男\n• Apache-2.0 开源，可商用\n\n小提醒：它主要念中文，英文词我另外做了处理，比如 Micron 读成「美光」。\n\n感谢作者 👏\nhttp://github.com/kevinzhow/mili-tts"
+  },
+  {
+    "author": "Serenity",
+    "url": "https://x.com/aleabitoreddit/status/2138277133072126235",
+    "when": "2026-12-30T22:12:50+08:00",
+    "text": "我一直喜欢从其他公司看 $NBIS / Neocloud 的映射信号……\n\n今天 $SHAZ 与一家 AI 客户签下 9.2 亿美元 GPU 合同：10.6 MW，期限 4.75 年。\n\n据称这是以更高价格重新签的……若按领先候选方粗算，涨幅可能约 +21%（1500 万 → 1820 万美元/MW）。\n\n对比对象是那份 1500 万美元/MW、总价 9.5 亿美元的 Global Technology Company 合同（即 SEC 文件里有 APAC 敞口的那份）。\n\n我主要在看新的 BIS 规定，以及 APAC 算力重新分配对西方 Neocloud 的二阶影响。\n\n但 $SHAZ 确实表明，即便出口限制迫使客户取消合同，Neocloud 仍能拿到约与 11 月同等定价的 5 年期承诺，经济性甚至更好。\n\nElon 还明确说，大批量、带高质量网络的 GPU 租赁价格正在显著上涨。\n\n再加上据报计划中的 2500 亿美元 Nvidia GPU 采购……所以我认为 Neocloud 的经济性长期会得到验证。"
+  },
+  {
+    "author": "川沐｜Trumoo🐮",
+    "url": "https://x.com/xiaomustock/status/2138124859872071722",
+    "when": "2026-12-30T12:07:45+08:00",
+    "text": "昨天在美债利率突然飙升的时候就应该预料今天，太后知后觉了"
+  },
+  {
+    "author": "川沐｜Trumoo🐮",
+    "url": "https://x.com/xiaomustock/status/2138083344793604406",
+    "when": "2026-12-30T09:22:47+08:00",
+    "text": "谷歌闭源模型被盗，代码公开这不是给开源模型送福利么"
+  }
+]
