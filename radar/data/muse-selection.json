@@ -1,145 +1,123 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "selections": [
     {
-      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "score": 8.0,
+      "summary_zh": "有报告称 ChatGPT Desktop 即便关闭训练与分析仍上传本地代码，OpenAI 方面回应称训练开关在服务端强制执行、客户端发送不等于用于训练；争议焦点在客户端实际外发了什么。",
+      "tags": [
+        "ChatGPT",
+        "隐私",
+        "编码Agent"
+      ],
+      "reason": "Agent 隐私硬事件，HN 焦点"
+    },
+    {
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "score": 7.5,
-      "summary_zh": "《纽约时报》报道 SpaceX 曾用 Anthropic 的 AI 训练 Grok；HN 评论提醒，Musk 此前在与 OpenAI 的诉讼作证时已承认 xAI 部分蒸馏过前沿模型，争议焦点在披露程度。",
+      "summary_zh": "证据仓库称 Claude Desktop 通过伪装子域名把明文对话标题发给第三方追踪服务 Sift，包括私人健康咨询标题；与 ChatGPT Desktop 事件同日发酵，桌面 Agent 数据外发成焦点。",
       "tags": [
-        "蒸馏",
-        "Grok",
-        "Anthropic"
+        "Claude",
+        "隐私",
+        "追踪"
       ],
-      "reason": "模型蒸馏硬事件与行业结构"
+      "reason": "桌面 Agent 数据收集证据"
     },
     {
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "score": 7.0,
-      "summary_zh": "一篇可视化讲解 LLM 工作原理的长文在 HN 受好评；评论也指出推理模型时代需补上 tool calls 与 reasoning 的讨论，重复指令置尾等旧技巧未必仍成立。",
+      "url": "https://spacexsi.com/news/grok-5",
+      "score": 7.5,
+      "summary_zh": "SpaceX 超级智能发布 Grok 5 beta：1.8T 参数 looped transformer、100T tokens 训练、22 万张 NVIDIA GPU 训 11 天，定价 $2/M 输入、$6/M 输出（beta 五折）；厂商称在工程与知识工作基准上成本显著低于同级模型，独立验证待跟进。",
       "tags": [
-        "LLM",
-        "可视化",
-        "推理"
-      ],
-      "reason": "阅读型技术材料，契合偏好"
-    },
-    {
-      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
-      "score": 6.5,
-      "summary_zh": "Helen Toner 批评 Google 关于测试环境未授权外泄的公告含糊：若模型权重未被窃取应明确说明，否则会让人以为发生了领先 AI 公司首例权重被盗。",
-      "tags": [
-        "Google",
-        "模型权重",
-        "安全"
-      ],
-      "reason": "承接昨日安全事件的焦点质疑"
-    },
-    {
-      "url": "https://www.v2ex.com/t/1268893#reply5",
-      "score": 6.5,
-      "summary_zh": "V2EX 用户复盘全自动开发被权限确认卡住：即便预先授予测试机全部管理员权限，agent 仍反复停下要求逐项授权，暴露 harness 权限设计与自治之间的真实摩擦。",
-      "tags": [
-        "Agent",
-        "Harness",
-        "权限"
-      ],
-      "reason": "一线 Agent 工程落地痛点"
-    },
-    {
-      "url": "https://www.v2ex.com/t/1268809#reply38",
-      "score": 6.5,
-      "summary_zh": "V2EX 用户按插件订阅额度推算，GPT 周额度从约 2486 降至 246.6，称用 6.2 sol 跑两个小任务便接近耗尽；为用户推算，非官方确认。",
-      "tags": [
-        "GPT",
-        "额度",
+        "Grok 5",
+        "前沿模型",
         "推理成本"
       ],
-      "reason": "真实账单与额度变化"
+      "reason": "前沿模型发布，含具体价格与训练规模"
     },
     {
-      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
       "score": 7.0,
-      "summary_zh": "GitHub 汇总 2026 年编码 agent、自动化与 Git 底层文章，核心问题包括多 agent 同仓库如何隔离变更、谁来审查、同时 push 如何处理，以及 agent 记忆与第二意见。",
+      "summary_zh": "Latent Space 报道阿里发布 Qwen Image 3.5 与 Qwen Audio 4，称其为全球第 3 图像模型、第 1 TTS 模型，但这次不再开源；开源阵营头部玩家转向闭源值得关注。",
       "tags": [
-        "编码Agent",
-        "Git",
-        "多代理"
+        "Qwen",
+        "开源",
+        "图像模型"
       ],
-      "reason": "多代理协作与工具链深水区"
+      "reason": "开源模型策略转折"
     },
     {
-      "url": "https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
       "score": 6.5,
-      "summary_zh": "vLLM-Omni 新增 Cloud TPU 后端，在 TPU v7x 上服务 FLUX、Qwen-Image、Wan 与 LTX-2，采用 Pallas attention、序列与 CFG 并行，并为部分模型提供可选编译。",
+      "summary_zh": "一篇 Mac 本地推理实测以 Qwen3.6-35B-A3B Q2 量化追求「够用」；评论指出更新的 Qwen4 35B 已全面超越，选型已过时——本地推理的模型迭代速度本身是看点。",
       "tags": [
-        "vLLM",
-        "TPU",
-        "开源"
+        "本地推理",
+        "Qwen",
+        "Mac"
       ],
-      "reason": "开源推理基础设施硬更新"
+      "reason": "开源模型真实体验与选型"
     },
     {
-      "url": "https://latent.space/p/ainews-gemini-4-breach/",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "score": 6.0,
+      "summary_zh": "Brendan Gregg 分享用 LLM 做性能分析的提示词实践；HN 评论提醒模糊地让 LLM 做 profiling 效果有限，应明确要求重构与 API/抽象层面的洞见。",
+      "tags": [
+        "性能",
+        "LLM",
+        "提示词"
+      ],
+      "reason": "一线工程工作流"
+    },
+    {
+      "url": "https://stopartex.com/ttps",
+      "score": 6.0,
+      "summary_zh": "ARTEX 攻击及其防御的站点引发讨论；评论者小规模对比 Artex、Shannon、Strix（GLM 5.3 驱动）与 Mythos 在两个应用上的缺陷发现能力，Mythos 明显领先。",
+      "tags": [
+        "安全",
+        "Agent",
+        "评测"
+      ],
+      "reason": "Agent 安全攻防实测对比"
+    },
+    {
+      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+      "score": 6.0,
+      "summary_zh": "美国出台首部禁止与战争、恐怖主义挂钩的预测市场合约的法律；预测市场监管从平台自律走向立法。",
+      "tags": [
+        "预测市场",
+        "监管"
+      ],
+      "reason": "量化相关监管硬事实"
+    },
+    {
+      "url": "https://www.v2ex.com/t/1268945#reply120",
+      "score": 6.0,
+      "summary_zh": "V2EX 用户自述收购 Claude 解封号供国内大厂跑蒸馏：称额度翻倍期 Max/Ultra 额度按 3 元/刀折算可观，解封过的号权重高、不易再封；为个人自述，未经独立证实。",
+      "tags": [
+        "蒸馏",
+        "Claude",
+        "额度"
+      ],
+      "reason": "蒸馏产业链一线自述，区分宣称"
+    },
+    {
+      "url": "https://latent.space/p/2026-recap/",
       "score": 5.5,
-      "summary_zh": "Latent Space 的 AINews 季度汇总梳理 AI Engineer Europe 的主要主题，试图提炼近几个月 AI 工程方向而非单日新闻。",
+      "summary_zh": "Latent Space 年终回顾：与 Gergely Orosz 谈「创造运气」，并汇总 2026 年最受欢迎内容；Gergely 回顾从写 JS/React 无人问津到 Dan Abramov 转发破圈的经历。",
       "tags": [
-        "AI工程",
-        "Latent Space"
+        "Latent Space",
+        "年终回顾"
       ],
-      "reason": "一线工程主题汇总"
+      "reason": "一线长访谈与年度汇总"
     },
     {
-      "url": "https://www.qbitai.com/2026/12/520099.html",
-      "score": 6.0,
-      "summary_zh": "小米 12 月 30 日发布 Xiaomi-Robotics-2，宣称是国内首个面向真实场景开箱即用的通用机器人基座模型；效果仍需独立实测验证。",
-      "tags": [
-        "机器人",
-        "基座模型",
-        "小米"
-      ],
-      "reason": "具身模型硬发布，区分宣称与实测"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/520106.html",
-      "score": 5.8,
-      "summary_zh": "高德发布具身仿真平台 ABot-Sim 0，宣称打通仿真训练全链路、真机补拣货成功率超 90%；成功率口径需看原文与独立验证。",
-      "tags": [
-        "具身仿真",
-        "高德"
-      ],
-      "reason": "仿真到真机的工程链路"
-    },
-    {
-      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
-      "score": 6.0,
-      "summary_zh": "Simon Willison 实测用 OpenAI 的 Skydive 语音控制 Mac 上的 Bambu Studio：口述简单 3D 物体即可建模并发送到打印机，称是迄今最接近 Jarvis 的体验。",
-      "tags": [
-        "语音Agent",
-        "3D打印",
-        "实测"
-      ],
-      "reason": "真实工作流实测"
-    },
-    {
-      "url": "https://www.v2ex.com/t/1268767#reply23",
-      "score": 6.0,
-      "summary_zh": "V2EX 讨论不同机器、不同 agent 如何协作续作：公司电脑用 Codex 开发一半、回家换工具接着做时，上下文无法同步是主要痛点。",
-      "tags": [
-        "多代理",
-        "上下文工程",
-        "Codex"
-      ],
-      "reason": "上下文跨设备协作问题"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/520116.html",
+      "url": "https://www.qbitai.com/2026/12/520277.html",
       "score": 5.6,
-      "summary_zh": "乐享科技旗下元点机器人 12 月 29 日在苏州举行 M1 人形机器人 5000 台量产下线交付仪式，并开放量产工厂；交付口径以厂商公布为准。",
+      "summary_zh": "量子位报道具身模型实现 200+ 任务零样本泛化，宣称效率为 GPT-Ada 的 89 倍；数字为厂商口径，方法与独立实测需看原文。",
       "tags": [
-        "人形机器人",
-        "量产"
+        "具身模型",
+        "零样本"
       ],
-      "reason": "量产交付硬事实"
+      "reason": "具身进展，区分宣称与实测"
     }
   ]
 }
